@@ -106,3 +106,6 @@ You care about safety and grounding.
 - Train a learned risk model  
 - Add evaluation scripts  
 - Add a user interface  
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidance on forks, Pull Requests, and keeping your fork in sync with this repository.
